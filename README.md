@@ -9,7 +9,7 @@ I build practical mobile apps that solve everyday problems.
 - **Mobile:** Flutter (Dart), iOS, Android
 - **AI / Speech:** Whisper speech-to-text, open-source language models
 - **Cloud:** Cloudflare Workers (free tier)
-- **Tools:** Git, GitHub, Xcode
+- **Tools:** Git, GitHub, VS Code
 
 ### 🌱 How I work
 - Start from a clear plan, then build in small, tested steps
