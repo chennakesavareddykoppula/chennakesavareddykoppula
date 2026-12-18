@@ -31,7 +31,7 @@ running without anyone babysitting it.
 <tr>
 <td>
 
-**[LinkedIn Daily Post Engine](https://github.com/chennakesavareddykoppula/my_projects)**
+**LinkedIn Daily Post Engine** <sub>(private repo)</sub>
 
 Posts once a day to LinkedIn by itself: a **Databricks new feature** first,
 otherwise the latest **AI news**, otherwise an evergreen AI topic.
