@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:FF3621&height=170&section=header&text=Chenna%20Kesava%20Reddy%20Koppula&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Engineer%20%C2%B7%20Azure%20Databricks&descAlignY=58&descSize=17" alt="Chenna Kesava Reddy Koppula — Data Engineer, Databricks" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:FF3621&height=170&section=header&text=Chenna%20Kesava%20Reddy%20Koppula&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Engineer%20%C2%B7%20AI%20%C2%B7%20Snowflake%20%C2%B7%20atabricks&descAlignY=58&descSize=17" alt="Chenna Kesava Reddy Koppula — Data Engineer, Databricks" width="100%"/>
 
 <a href="https://www.linkedin.com/in/chenna-kesava-reddy-koppula">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
