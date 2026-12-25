@@ -25,28 +25,6 @@ running without anyone babysitting it.
 
 ---
 
-### 🚀 Featured project
-
-<table>
-<tr>
-<td>
-
-**LinkedIn Daily Post Engine** <sub>(private repo)</sub>
-
-Posts once a day to LinkedIn by itself: a **Databricks new feature** first,
-otherwise the latest **AI news**, otherwise an evergreen AI topic.
-
-`GitHub Actions` → `RSS feeds` → `Groq picks` → `Claude writes` → `code checks` → `LinkedIn API`
-
-Every number in a post is checked against its source before it goes out. 800+ offline
-tests, mypy strict, a kill switch and a preview mode.
-
-</td>
-</tr>
-</table>
-
----
-
 ### 🛠️ Tech stack
 
 **Data platform**<br/>
