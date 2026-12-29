@@ -13,8 +13,8 @@
 
 ### 👋 About me
 
-I'm a **data engineer** who builds the pipelines that move, check and organise data on
-**Azure Databricks**. My focus is ingestion, validation and orchestration that keeps
+I'm a **AI data engineer** who builds the pipelines that move, check and organise data on
+**Databricks**. My focus is ingestion, validation and orchestration that keeps
 running without anyone babysitting it.
 
 - 🏗️ **Medallion architecture**: Bronze/Silver/Gold layers on Delta Lake
