@@ -21,7 +21,8 @@ running without anyone babysitting it.
 - ⚙️ **Metadata-driven pipelines**: one framework, many sources, configured by tables, not code
 - 🔌 **Ingestion from SQL Server** with Lakeflow Connect and Lakehouse Federation in Unity Catalog
 - ✅ **Data quality**: completeness and hash validation before data moves up a layer
-- 🤖 **AI on data**: putting LLMs to work on real pipelines and real content
+- 🤖 **AI applications on Databricks**: LLMs, agents and automation built on governed lakehouse data
+- 💡 **Tech enthusiast**: I try new Databricks features and share a [runnable example every day](https://github.com/chennakesavareddykoppula/databricks-daily-examples)
 
 ---
 
